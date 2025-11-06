@@ -1,0 +1,20 @@
+# Ignore Python cache and virtual env
+__pycache__/
+*.pyc
+.venv/
+
+# Ignore data
+data/raw_custom/
+data/processed/
+
+# Ignore uploads & saved data contents
+uploads/*
+saved_data/*
+
+# Keep folder structure
+!uploads/.gitkeep
+!saved_data/.gitkeep
+
+# Ignore local system files
+.DS_Store
+Thumbs.db
