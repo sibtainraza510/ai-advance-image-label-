@@ -7,7 +7,7 @@ step 1;
 #Clone the repository
 
 
-git clone https://github.com/yourusername/image-classification-api.git
+git clone https://github.com/sibtainraza510/ai-advance-image-label-
 cd image-classification-api
 
 
